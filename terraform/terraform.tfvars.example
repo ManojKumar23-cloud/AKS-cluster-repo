@@ -1,8 +1,16 @@
-# Copy this file to terraform.tfvars and replace the subscription ID.
 subscription_id     = "YOUR_AZURE_SUBSCRIPTION_ID"
 location            = "Central India"
-resource_group_name = "rg-aks-terraform"
-aks_cluster_name    = "aks-terraform-demo"
-node_count          = 2
-node_vm_size        = "Standard_D2s_v5"
+resource_group_name = "AKS-terraform-RG"
+aks_cluster_name    = "AKS-terraform-demo"
+
+node_count          = 1
+node_vm_size        = "Standard_D2ls_v5"
 acr_name_prefix     = "aksdemomk"
+
+# Virtual Network Configuration
+vnet_address_space  = ["172.16.0.0/16"]
+aks_subnet_prefixes = ["172.16.1.0/24"]
+
+# AKS Network Configuration
+pod_cidr            = "172.20.0.0/16"
+service_cidr        = "172.21.0.0/16"

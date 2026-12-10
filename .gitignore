@@ -14,3 +14,14 @@ terraform/terraform.tfvars
 .kube/
 .DS_Store
 Thumbs.db
+
+# Terraform variable files and local configuration
+*.tfvars
+!*.tfvars.example
+.terraformrc
+terraform.rc
+
+# Local credentials and keys
+kubeconfig
+*.pem
+*.key
